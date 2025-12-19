@@ -1,0 +1,29 @@
+
+> live_streaming_server@1.0.0 start
+> node index.js
+
+Server started on port 3000
+Client connected: h2md6t
+Client connected: 0bgi8k
+Received event 'join_room' from client h2md6t in room N/A
+Client 2 joined room 111
+Received event 'join_room' from client 0bgi8k in room N/A
+Client 1 joined room 111
+Received event 'live.chat.message' from client h2md6t in room 111
+Broadcasted 'live.chat.message' in room 111 from 2
+Received event 'live.like' from client h2md6t in room 111
+Broadcasted 'live.like' in room 111 from 2
+Received event 'live.like' from client h2md6t in room 111
+Broadcasted 'live.like' in room 111 from 2
+Received event 'live.gift.send' from client h2md6t in room 111
+Broadcasted 'live.gift.send' in room 111 from 2
+Received event 'live.like' from client h2md6t in room 111
+Broadcasted 'live.like' in room 111 from 2
+Received event 'live.like' from client h2md6t in room 111
+Broadcasted 'live.like' in room 111 from 2
+Received event 'live.gift.send' from client h2md6t in room 111
+Broadcasted 'live.gift.send' in room 111 from 2
+Received event 'live.gift.send' from client h2md6t in room 111
+Broadcasted 'live.gift.send' in room 111 from 2
+Received event 'live.chat.message' from client 0bgi8k in room 111
+Broadcasted 'live.chat.message' in room 111 from 1
